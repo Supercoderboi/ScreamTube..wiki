@@ -1,4 +1,3 @@
-# **VERSIONS**
 ### Beta 1
 * creation
 
