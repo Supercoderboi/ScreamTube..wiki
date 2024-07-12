@@ -14,5 +14,9 @@
 ### 1.2.0
 * file uploading added
 
+### 1.2.1
+* Bug fixes 
+- [Fixed bug](https://github.com/Supercoderboi/ScreamTube./issues/2)
+
 ***
 > Some versions are not mentioned before 1.15
