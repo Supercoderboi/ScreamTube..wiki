@@ -1,4 +1,6 @@
 # **About ScreamTube**
+
+**SCREAMTUBE IS NOW PERMANENTLY SHUT DOWN DEVELOPMENT HAS BEEN STOPPED**
 ScreamTube, created by the talented 12-year-old coder Ethan Paul, began as a small project—a way for Ethan to push his coding abilities to the max. Inspired when he was just 11, development initially stalled due to API access limitations. However, in 2024, everything changed when Ethan discovered Supabase. Suddenly, his fun side project transformed into a full-scale website designed for communication.
 
 ### **Features**
