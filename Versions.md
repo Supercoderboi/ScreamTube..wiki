@@ -21,5 +21,9 @@
 ### 1.2.2 (12-7-2024)
 * Added logout feature
 
+### 1.2.3 (17-07-2024)
+* Added online see online users option
+* fixed some bugs on signup
+
 ***
 > Some versions are not mentioned before 1.15
