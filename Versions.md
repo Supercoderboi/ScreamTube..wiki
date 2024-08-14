@@ -25,5 +25,9 @@
 * Added online see online users option
 * fixed some bugs on signup
 
+### 1.2.4 (14-8-2024)
+*Added notifications
+*Bug fixes
+
 ***
 > Some versions are not mentioned before 1.15
