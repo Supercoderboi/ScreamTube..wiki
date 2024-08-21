@@ -29,5 +29,8 @@
 *Added notifications
 *Bug fixes
 
+### 1.2.5 (21-8-2024)
+*invite no longer requires email only id
+
 ***
 > Some versions are not mentioned before 1.15
