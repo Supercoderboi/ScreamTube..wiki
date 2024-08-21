@@ -26,11 +26,11 @@
 * fixed some bugs on signup
 
 ### 1.2.4 (14-8-2024)
-*Added notifications
-*Bug fixes
+* Added notifications
+* Bug fixes
 
 ### 1.2.5 (21-8-2024)
-*invite no longer requires email only id
+* invite no longer requires email only id
 
 ***
 > Some versions are not mentioned before 1.15
