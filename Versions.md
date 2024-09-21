@@ -32,5 +32,8 @@
 ### 1.2.5 (21-8-2024)
 * invite no longer requires email only id
 
+### 1.2.6 (12-09-2024)
+* Ai has now been added
+    To use Ai type @ScreamAi <your_prompt>
 ***
 > Some versions are not mentioned before 1.15
