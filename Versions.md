@@ -35,5 +35,14 @@
 ### 1.2.6 (12-09-2024)
 * Ai has now been added
     To use Ai type @ScreamAi <your_prompt>
+### 1.2.7 (28-09-2024)
+* Now using google Ai
+* Loading screen
+* TEXT FORMATTING FEATURES
+    * **bold** use `**<text>**`
+    * _italics_ use `*<text>*`
+    * heading use `## <heading>`
+
+*Text area upgrades
 ***
 > Some versions are not mentioned before 1.15
