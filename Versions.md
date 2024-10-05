@@ -44,5 +44,9 @@
     * heading use `## <heading>`
 
 *Text area upgrades
+
+### 1.3.0 (05-10-2024)
+* chat pictures added
+* bug squishing
 ***
 > Some versions are not mentioned before 1.15
