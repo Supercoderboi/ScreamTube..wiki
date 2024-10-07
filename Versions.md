@@ -48,5 +48,9 @@
 ### 1.3.0 (05-10-2024)
 * chat pictures added
 * bug squishing
+
+### 1.3.1 (07-10-2024)
+* Collapsable sidebar!
+* Bug squishing
 ***
 > Some versions are not mentioned before 1.15
